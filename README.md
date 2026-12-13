@@ -9,7 +9,6 @@
 A brief description of what this project does and who it's for
 
 <p data-importer="text" align="left">Hello World!!</p>
-###
 
 <br clear="both">
 
