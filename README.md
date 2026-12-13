@@ -4,17 +4,11 @@
 
 ###
 
-<table border="0" style="border-collapse: collapse; border: none;">
-  <tr style="border: none;">
-    <td valign="middle" width="120" style="border: none;">
-      <img src="https://i.pinimg.com/originals/82/08/dc/8208dc5db7f0e98482db3c727113c47a.gif" alt="Logo" width="100" />
-    </td>
-    <td valign="middle" style="border: none;">
-      <h1>Project Title</h1>
-      <p>A brief description of what this project does and who it's for</p>
-    </td>
-  </tr>
-</table>
+<img src="https://i.pinimg.com/originals/82/08/dc/8208dc5db7f0e98482db3c727113c47a.gif" alt="Logo" align="left" width="100" />
+
+# Project Title
+
+A brief description of what this project does and who it's for
 
 <p data-importer="text" align="left">Hello World!!</p>
 
