@@ -4,6 +4,18 @@
 
 ###
 
+<table>
+  <tr>
+    <td valign="middle" width="120">
+      <img src="https://i.pinimg.com/originals/82/08/dc/8208dc5db7f0e98482db3c727113c47a.gif" alt="Logo" width="100" />
+    </td>
+    <td valign="middle">
+      <h1>Project Title</h1>
+      <p>A brief description of what this project does and who it's for</p>
+    </td>
+  </tr>
+</table>
+
 <p data-importer="text" align="left">Hello World!!</p>
 
 ###
