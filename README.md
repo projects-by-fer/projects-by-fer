@@ -2,14 +2,17 @@
   <img style="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&section=header&reversal=false&fontSize=70&fontColor=FFFFFF&fontAlign=50&fontAlignY=50&stroke=-&animation=twinkling&descSize=20&descAlign=50&descAlignY=50&theme=cobalt"  />
 </div>
 
+<div data-importer="border">
+  <img style="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&section=header&reversal=false&fontSize=70&fontColor=FFFFFF&fontAlign=50&fontAlignY=50&stroke=-&animation=twinkling&descSize=20&descAlign=50&descAlignY=50&theme=cobalt"  />
+</div>
+
 <img src="https://i.pinimg.com/originals/82/08/dc/8208dc5db7f0e98482db3c727113c47a.gif" alt="Logo" align="left" width="100" />
 
-# Project Title
+## Project Title
 
 A brief description of what this project does and who it's for
 
 <p data-importer="text" align="left">Hello World!!</p>
-
 ###
 
 <br clear="both">
