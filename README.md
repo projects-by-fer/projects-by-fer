@@ -7,6 +7,12 @@
 
 Con experiencia en soporte de sistemas y desarrollo web, me enfoco en hacer que las cosas funcionen bien y tengan buen diseño. Disfruto probar ideas nuevas y aprender sobre la marcha.
 
+* 🚀 Construyendo ahora: proyectos web interactivos, catálogos dinámicos y herramientas con Google Apps Script y Firebase.
+* 🎯 Siguiente nivel: Ciberseguridad e Informática forense.
+* 🧠 Ahorita mismo: puliendo mis repositorios y aprendiendo cosas nuevas cada semana.
+* ☕ Modo relax: música tranquila, videojuegos o una buena película cuando toca desconectar.
+* 🎧 Playlists Sonando: urlsify.com/musiclove
+
 <br clear="both">
 
 <div data-importer="techs" align="center">
