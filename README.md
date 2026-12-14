@@ -3,7 +3,7 @@
 </div>
 <img src="https://i.pinimg.com/originals/82/08/dc/8208dc5db7f0e98482db3c727113c47a.gif" alt="Logo" align="left" width="100" />
 
-### ¡Hola! Bienvenido a mi espacio ✨ | Soporte Técnico / Desarrollo de Software
+### ¡Hola! Bienvenido a mi espacio ✨
 
 Con experiencia en soporte de sistemas y desarrollo web, me enfoco en hacer que las cosas funcionen bien y tengan buen diseño. Disfruto probar ideas nuevas y aprender sobre la marcha.
 
