@@ -5,9 +5,7 @@
 
 ### ¡Hola! Bienvenido a mi espacio ✨ | Soporte Técnico / Desarrollo de Software
 
-A brief description of what this project does and who it's for
-
-<p data-importer="text" align="left">Hello World!!</p>
+Con experiencia en soporte de sistemas y desarrollo web, me enfoco en hacer que las cosas funcionen bien y tengan buen diseño. Disfruto probar ideas nuevas y aprender sobre la marcha.
 
 <br clear="both">
 
