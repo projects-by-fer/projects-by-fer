@@ -41,14 +41,6 @@ Con experiencia en soporte de sistemas y desarrollo web, me enfoco en hacer que 
 
 ###
 
-  <br clear="both">
-
-<div data-importer="profile-views" align="center">
-  <img data-importer="profile-views" src="https://visitor-badge.laobi.icu/badge?page_id=maurodesouza.maurodesouza&"  />
-</div>
-
-###
-
 <picture data-importer="pacman">
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/projects-by-fer/projects-by-fer/pacman-output/pacman-contribution-graph-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/projects-by-fer/projects-by-fer/pacman-output/pacman-contribution-graph.svg">
