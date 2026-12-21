@@ -11,7 +11,6 @@ Con experiencia en soporte de sistemas y desarrollo web, me enfoco en hacer que 
 * 🎯 Siguiente nivel: Ciberseguridad e Informática forense.
 * 🧠 Ahorita mismo: puliendo mis repositorios y aprendiendo cosas nuevas cada semana.
 * ☕ Modo relax: música tranquila, videojuegos o una buena película cuando toca desconectar.
-* 🎧 Playlists Sonando: urlsify.com/musiclove
 
 <br clear="both">
 
